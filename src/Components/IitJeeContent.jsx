@@ -844,7 +844,7 @@ function IitJeeContent() {
 
           <div className="bg-white border border-slate-100 rounded-2xl p-6 max-w-xl mx-auto shadow-sm">
             <p className="text-xs sm:text-sm text-slate-500 leading-relaxed font-bold">
-              Want to check scholarship opportunities? Appear for our T-MAT scholarship exam to avail up to 100% concession on JEE fees.
+              Want to check scholarship opportunities? Appear for our TE-MAT scholarship exam to avail up to 100% concession on JEE fees.
             </p>
             <button 
               onClick={() => handleOpenModal("IIT-JEE Fees & Scholarship")}

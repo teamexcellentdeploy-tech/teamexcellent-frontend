@@ -195,7 +195,7 @@ export default function JeeClass12() {
     },
     {
       q: "Are scholarships available for JEE courses?",
-      a: "Yes! Students can participate in our T-MAT (Team Excellent Mentorship & Admission Test) to avail scholarships up to 100% on course tuition fees."
+      a: "Yes! Students can participate in our TE-MAT (Team Excellent Mentorship & Admission Test) to avail scholarships up to 100% on course tuition fees."
     },
     {
       q: "How can I take admission to Team Excellent?",
@@ -209,7 +209,7 @@ export default function JeeClass12() {
     { label: "JEE Advanced Coaching in Patna", to: "/jee-advanced-coaching-in-patna" },
     { label: "JEE Dropper Coaching in Patna", to: "/jee-dropper-coaching-in-patna" },
     { label: "JEE Foundation Coaching in Patna", to: "/class-6-to-10" },
-    { label: "JEE Scholarship (T-MAT)", to: "/scholarship" },
+    { label: "JEE Scholarship (TE-MAT)", to: "/scholarship" },
     { label: "JEE Admission in Patna", to: "/admission" },
     { label: "JEE Results", to: "/result" }
   ];
@@ -294,7 +294,7 @@ export default function JeeClass12() {
             },
             "offers": {
               "@type": "Offer",
-              "category": "Up to 100% Scholarship via T-MAT",
+              "category": "Up to 100% Scholarship via TE-MAT",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             }
@@ -688,7 +688,7 @@ export default function JeeClass12() {
           <div className="max-w-3xl mx-auto bg-slate-50 border border-slate-100 rounded-3xl p-8">
             <h3 className="font-bold text-base text-slate-800 mb-3">JEE Coaching Fees at Team Excellent</h3>
             <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mb-6">
-              The fee for JEE coaching may vary depending on the course, batch, duration, and student program. Students and parents can contact Team Excellent for the latest fee structure, available T-MAT scholarships, and installment options.
+              The fee for JEE coaching may vary depending on the course, batch, duration, and student program. Students and parents can contact Team Excellent for the latest fee structure, available TE-MAT scholarships, and installment options.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <button 

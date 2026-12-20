@@ -23,7 +23,7 @@ export default function AdmissionRoadmap() {
     },
     {
       number: "03",
-      title: "T-MAT Scholarship Test",
+      title: "TE-MAT Scholarship Test",
       desc: "Participate in the Team Excellent Mentorship & Admission Test to evaluate levels and claim up to 100% fee waivers.",
       icon: <GraduationCap className="w-6 h-6 text-amber-500" />,
       color: "border-l-amber-500"

@@ -96,10 +96,10 @@ export default function Result() {
                       },
                       {
                         "@type": "Question",
-                        "name": "How do I check my T-MAT scholarship result?",
+                        "name": "How do I check my TE-MAT scholarship result?",
                         "acceptedAnswer": {
                           "@type": "Answer",
-                          "text": "T-MAT scholarship exam scores and eligible fee waivers (up to 100%) are sent via SMS/WhatsApp to registered numbers and displayed on our Scholarship page."
+                          "text": "TE-MAT scholarship exam scores and eligible fee waivers (up to 100%) are sent via SMS/WhatsApp to registered numbers and displayed on our Scholarship page."
                         }
                       }
                     ]
@@ -129,7 +129,7 @@ export default function Result() {
                             </Link>
                             {", "}
                             <Link to="/scholarship" className="font-bold text-amber-600 hover:underline">
-                                T-MAT Scholarship Results
+                                TE-MAT Scholarship Results
                             </Link>
                             {", or log in to your "}
                             <Link to="/student-portal" className="font-bold text-[#5B2D7C] hover:underline">

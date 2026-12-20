@@ -95,7 +95,7 @@ export default function JeeDroppers() {
     { step: "1", title: "Enquiry & Center Visit", desc: "Visit our Patna center or contact counselor to learn details." },
     { step: "2", title: "Counselling & Academic Check", desc: "Discuss past scores and identify critical prep improvement areas." },
     { step: "3", title: "Course Selection", desc: "Opt for the dedicated 1-Year JEE Droppers target batch." },
-    { step: "4", title: "Fee Payment & T-MAT", desc: "Complete registration fees or claim concessions via T-MAT scholarship." },
+    { step: "4", title: "Fee Payment & TE-MAT", desc: "Complete registration fees or claim concessions via TE-MAT scholarship." },
     { step: "5", title: "Batch Allocation", desc: "Receive study materials, timetable schedule, and digital batch access." },
     { step: "6", title: "Classes Begin", desc: "Start regular daily lectures, study desks, and weekly test tracks." }
   ];
@@ -139,7 +139,7 @@ export default function JeeDroppers() {
     },
     {
       question: "What is the fee for JEE dropper coaching?",
-      answer: "Our fees are highly competitive. Students can secure up to 100% fee waivers based on their scores in the T-MAT Scholarship Exam. Contact our center for a detailed fee structure."
+      answer: "Our fees are highly competitive. Students can secure up to 100% fee waivers based on their scores in the TE-MAT Scholarship Exam. Contact our center for a detailed fee structure."
     },
     {
       question: "Can an average student improve their JEE rank through a dropper year?",
@@ -521,7 +521,7 @@ export default function JeeDroppers() {
 
             <div className="max-w-3xl mx-auto bg-slate-50 border border-slate-100 rounded-3xl p-8">
               <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mb-6">
-                Fees for the 1-Year JEE Droppers program depend on study material options, tests access, and student categories. Team Excellent offers concessions up to 100% on tuition depending on T-MAT scholarship results. Please contact our counseling team for the current detailed fee structure.
+                Fees for the 1-Year JEE Droppers program depend on study material options, tests access, and student categories. Team Excellent offers concessions up to 100% on tuition depending on TE-MAT scholarship results. Please contact our counseling team for the current detailed fee structure.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <button 
@@ -534,7 +534,7 @@ export default function JeeDroppers() {
                   to="/admission" 
                   className="px-6 py-3 bg-white text-slate-700 text-xs font-bold rounded-xl border border-slate-200 hover:border-[#5B2D7C]/60 hover:bg-[#5B2D7C]/5 transition"
                 >
-                  T-MAT Registration
+                  TE-MAT Registration
                 </Link>
               </div>
             </div>

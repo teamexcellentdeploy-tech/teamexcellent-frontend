@@ -116,11 +116,11 @@ function JeeAdvancedContent() {
     },
     {
       question: "What is the JEE Advanced coaching fee?",
-      answer: "Please contact our center near NMCH College, Patna for detailed fee tables. High performers in our T-MAT test can receive up to 100% tuition fee scholarships."
+      answer: "Please contact our center near NMCH College, Patna for detailed fee tables. High performers in our TE-MAT test can receive up to 100% tuition fee scholarships."
     },
     {
       question: "How can I join JEE Advanced coaching at Team Excellent?",
-      answer: "You can apply through our T-MAT scholarship entrance test, submit an inquiry on our official website, or visit our Saketpuri center in Patna for direct admissions."
+      answer: "You can apply through our TE-MAT scholarship entrance test, submit an inquiry on our official website, or visit our Saketpuri center in Patna for direct admissions."
     }
   ];
 
@@ -648,7 +648,7 @@ function JeeAdvancedContent() {
             <ul className="space-y-3.5 text-xs sm:text-sm text-slate-600 font-medium">
               <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Includes all module books and worksheets (no extra hidden charges).</li>
               <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Access to NTA CBT simulated computer lab room tests.</li>
-              <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Scholarships up to 100% available based on T-MAT exam scores.</li>
+              <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Scholarships up to 100% available based on TE-MAT exam scores.</li>
             </ul>
 
             <div className="bg-purple-50/50 p-4 rounded-xl border border-purple-100 text-xs text-slate-600 font-bold text-center">
@@ -925,7 +925,7 @@ function JeeAdvancedContent() {
               </div>
               <div className="p-3 bg-white border border-slate-100 rounded-xl">
                 <span className="font-bold text-xs text-[#522871]">Step 3</span>
-                <p className="text-xs text-slate-700 font-bold mt-1">T-MAT Scholarship</p>
+                <p className="text-xs text-slate-700 font-bold mt-1">TE-MAT Scholarship</p>
               </div>
               <div className="p-3 bg-white border border-slate-100 rounded-xl">
                 <span className="font-bold text-xs text-[#522871]">Step 4</span>

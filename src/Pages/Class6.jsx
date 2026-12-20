@@ -107,7 +107,7 @@ export default function Class6() {
                 "name": "Can Class 6 students win scholarships at Team Excellent?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, Class 6 students can appear for the T-MAT scholarship exam to receive up to 100% scholarship on tuition fees."
+                  "text": "Yes, Class 6 students can appear for the TE-MAT scholarship exam to receive up to 100% scholarship on tuition fees."
                 }
               },
               {

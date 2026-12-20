@@ -131,7 +131,7 @@ export default function Jee() {
             ],
             "offers": {
               "@type": "Offer",
-              "category": "Scholarship Available up to 100% via T-MAT Exam",
+              "category": "Scholarship Available up to 100% via TE-MAT Exam",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             },
@@ -200,7 +200,7 @@ export default function Jee() {
                 "name": "Is scholarship available for JEE coaching at Team Excellent?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, students can appear for the T-MAT (Team Excellent Talent Search Examination) to receive up to 100% scholarships on tuition fees."
+                  "text": "Yes, students can appear for the TE-MAT (Team Excellent Talent Search Examination) to receive up to 100% scholarships on tuition fees."
                 }
               },
               {

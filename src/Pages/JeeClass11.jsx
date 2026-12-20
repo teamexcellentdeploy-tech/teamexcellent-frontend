@@ -108,7 +108,7 @@ export default function JeeClass11() {
             ],
             "offers": {
               "@type": "Offer",
-              "category": "Scholarship Available up to 100% via T-MAT Exam",
+              "category": "Scholarship Available up to 100% via TE-MAT Exam",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             }
@@ -150,7 +150,7 @@ export default function JeeClass11() {
                 "name": "Can students get scholarships for JEE coaching at Team Excellent?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, through the T-MAT (Team Excellent Mentorship & Admission Test) examination, deserving students can secure up to 100% scholarship on course tuition fees."
+                  "text": "Yes, through the TE-MAT (Team Excellent Mentorship & Admission Test) examination, deserving students can secure up to 100% scholarship on course tuition fees."
                 }
               }
             ]

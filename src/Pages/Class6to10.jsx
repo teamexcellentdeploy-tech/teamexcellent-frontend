@@ -111,7 +111,7 @@ export default function Class6to10() {
             ],
             "offers": {
               "@type": "Offer",
-              "category": "Scholarship Available up to 100% via T-MAT Exam",
+              "category": "Scholarship Available up to 100% via TE-MAT Exam",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             },
@@ -180,7 +180,7 @@ export default function Class6to10() {
                 "name": "Are scholarships available for junior students?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, Class 6 to 10 students can appear for the T-MAT examination to win scholarships up to 100% on their tuition fees."
+                  "text": "Yes, Class 6 to 10 students can appear for the TE-MAT examination to win scholarships up to 100% on their tuition fees."
                 }
               }
             ]

@@ -10,7 +10,7 @@ import LazySection from '../Components/LazySection'
 const WhyChooseSection = lazy(() => import('../Components/WhyChooseSection'))
 const Programs = lazy(() => import('../Components/Programs'))
 const ResultsSection = lazy(() => import('../Components/ResultsSection'))
-const TMatSection = lazy(() => import('../Components/TMatSection'))
+const TematSection = lazy(() => import('../Components/TematSection'))
 const Features = lazy(() => import('../Components/Features'))
 const TrustedSection = lazy(() => import('../Components/TrustedSection'))
 const FAQSection = lazy(() => import('../Components/FAQSection'))
@@ -74,7 +74,7 @@ export default function Home() {
     },
     {
       question: "How can I take admission to Team Excellent?",
-      answer: "You can apply online, take our T-MAT scholarship exam, or visit our Patna admission desk near NMCH College. Admissions are open for both foundation and entrance batches."
+      answer: "You can apply online, take our TE-MAT scholarship exam, or visit our Patna admission desk near NMCH College. Admissions are open for both foundation and entrance batches."
     },
     {
       question: "How can I contact Team Excellent?",
@@ -281,7 +281,7 @@ export default function Home() {
             <ResultsSection />
           </LazySection>
           <LazySection fallbackHeight="300px">
-            <TMatSection />
+            <TematSection />
           </LazySection>
           <LazySection fallbackHeight="300px">
             <WhyChooseSection />

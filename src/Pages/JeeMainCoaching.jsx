@@ -14,7 +14,7 @@ import TrustedSection from "../Components/TrustedSection";
 import Testimonials from "../Components/Testimonials";
 import ExploreLinks from "../Components/ExploreLinks";
 import FAQSection from "../Components/FAQSection";
-import TMatSection from "../Components/TMatSection";
+import TematSection from "../Components/TematSection";
 import StudyMaterialSection from "../Components/StudyMaterialSection";
 
 export default function JeeMainCoaching() {
@@ -30,7 +30,7 @@ export default function JeeMainCoaching() {
     { value: "99.8%", label: "Top JEE Main Percentile", sub: "Achieved by classroom students" },
     { value: "45+", label: "Full NTA CBT Mock Tests", sub: "Simulated exam hall environment" },
     { value: "35-45", label: "Small Batch Strength", sub: "Individual attention guaranteed" },
-    { value: "100%", label: "T-MAT Scholarship", sub: "Up to 100% fee waiver for merit" }
+    { value: "100%", label: "TE-MAT Scholarship", sub: "Up to 100% fee waiver for merit" }
   ];
 
   const strategyPhases = [
@@ -122,14 +122,14 @@ export default function JeeMainCoaching() {
     "In-person daily doubt desks after regular classes to resolve every single query",
     "Chapter-wise 15-year JEE Main PYQ booklets with complete step-by-step solutions",
     "Detailed student performance analytics and attendance monitoring on Student Portal",
-    "Transparent fee structure with up to 100% scholarships via the T-MAT Entrance Exam",
+    "Transparent fee structure with up to 100% scholarships via the TE-MAT Entrance Exam",
     "Proven track record of top NIT, IIIT, and IIT selections year after year in Bihar",
     "Safe, central campus in Saketpuri, Patna with nearby verified hostel accommodations"
   ];
 
   const admissionSteps = [
     { step: "Step 1", title: "Enquiry & Counseling", desc: "Submit the online enquiry form or visit our Saketpuri center for free expert career counseling." },
-    { step: "Step 2", title: "T-MAT Scholarship Exam", desc: "Appear for the Team Excellent Talent Search Exam to qualify for up to 100% fee scholarships." },
+    { step: "Step 2", title: "TE-MAT Scholarship Exam", desc: "Appear for the Team Excellent Talent Search Exam to qualify for up to 100% fee scholarships." },
     { step: "Step 3", title: "Batch Selection", desc: "Choose the target program (Class 11 2-Year, Class 12 1-Year, or Dropper Rank Booster)." },
     { step: "Step 4", title: "Registration & Kit", desc: "Complete registration to collect the complete printed JEE Main study packages and DPP sets." },
     { step: "Step 5", title: "Portal Onboarding", desc: "Receive login credentials for the online CBT Test Series and Student Portal dashboard." },
@@ -139,7 +139,7 @@ export default function JeeMainCoaching() {
   const faqs = [
     {
       question: "Which is the best JEE Main coaching institute in Patna?",
-      answer: "Team Excellent Career Institute in Saketpuri, Patna is widely recognized as one of the best JEE Main coaching institutes in Patna. It offers mentorship by IIT-BHU and IIT Kanpur alumni, small batch sizes (35-45 students), 45+ full-length NTA CBT mock tests, daily 1-on-1 doubt counters, and scholarships of up to 100% via the T-MAT Exam."
+      answer: "Team Excellent Career Institute in Saketpuri, Patna is widely recognized as one of the best JEE Main coaching institutes in Patna. It offers mentorship by IIT-BHU and IIT Kanpur alumni, small batch sizes (35-45 students), 45+ full-length NTA CBT mock tests, daily 1-on-1 doubt counters, and scholarships of up to 100% via the TE-MAT Exam."
     },
     {
       question: "How does Team Excellent help students score 99+ percentile in JEE Main?",
@@ -147,7 +147,7 @@ export default function JeeMainCoaching() {
     },
     {
       question: "What is the fee structure for JEE Main coaching at Team Excellent Patna?",
-      answer: "Our fee structure is affordable and transparent. Deserving and meritorious students can secure up to 100% scholarship on coaching tuition fees through the Team Excellent Talent Search & Scholarship Test (T-MAT). Contact our admission desk at +91-9942000371 for specific batch fees."
+      answer: "Our fee structure is affordable and transparent. Deserving and meritorious students can secure up to 100% scholarship on coaching tuition fees through the Team Excellent Talent Search & Scholarship Test (TE-MAT). Contact our admission desk at +91-9942000371 for specific batch fees."
     },
     {
       question: "Are mock tests conducted on the real NTA computer-based (CBT) pattern?",
@@ -187,7 +187,7 @@ export default function JeeMainCoaching() {
     { label: "JEE Dropper Coaching in Patna", to: "/jee-dropper-coaching-in-patna" },
     { label: "JEE Rank Predictor 2026", to: "/rank-predictor" },
     { label: "JEE College Predictor", to: "/college-predictor" },
-    { label: "T-MAT 100% Scholarship Test", to: "/scholarship" },
+    { label: "TE-MAT 100% Scholarship Test", to: "/scholarship" },
     { label: "CBT Test Series Platform", to: "/test-series" },
     { label: "Study Material & DPPs", to: "/study-material" },
     { label: "JEE Results & Toppers", to: "/result/jee" },
@@ -350,7 +350,7 @@ export default function JeeMainCoaching() {
                 "name": "What is the fee structure and scholarship for JEE Main coaching?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Fees depend on the chosen batch (Class 11, Class 12, or Dropper). Students can avail up to 100% scholarship through our T-MAT entrance test."
+                  "text": "Fees depend on the chosen batch (Class 11, Class 12, or Dropper). Students can avail up to 100% scholarship through our TE-MAT entrance test."
                 }
               },
               {
@@ -420,7 +420,7 @@ export default function JeeMainCoaching() {
                   className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-slate-700 hover:border-[#5B2D7C]/60 hover:bg-[#5B2D7C]/5 transition duration-200"
                 >
                   <Sparkles className="w-4 h-4 text-amber-500" />
-                  Take 100% Scholarship Test (T-MAT)
+                  Take 100% Scholarship Test (TE-MAT)
                 </Link>
                 <Link 
                   to="/rank-predictor" 
@@ -729,8 +729,8 @@ export default function JeeMainCoaching() {
           </div>
         </section>
 
-        {/* 7. T-MAT 100% Scholarship Banner */}
-        <TMatSection theme="purple" />
+        {/* 7. TE-MAT 100% Scholarship Banner */}
+        <TematSection theme="purple" />
 
         {/* JEE Main Study Material Section */}
         <StudyMaterialSection type="jee" title="JEE Main Study Material, DPPs & CBT Mock Kit" />
@@ -894,7 +894,7 @@ export default function JeeMainCoaching() {
             </h2>
             
             <p className="text-purple-100 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl">
-              Don't leave your engineering dream to chance. Join Patna's most trusted coaching institute and gain access to top IITian mentorship, 45+ NTA CBT mock exams, and up to 100% scholarship via the T-MAT exam.
+              Don't leave your engineering dream to chance. Join Patna's most trusted coaching institute and gain access to top IITian mentorship, 45+ NTA CBT mock exams, and up to 100% scholarship via the TE-MAT exam.
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mt-4">

@@ -46,11 +46,11 @@ function AdmissionProcess() {
   const faqs = [
     {
       question: "How can I take admission to Team Excellent?",
-      answer: "You can apply for admission by filling out the online enquiry form on our website, registering for the T-MAT scholarship exam, or visiting our Patna campus near NMCH College directly."
+      answer: "You can apply for admission by filling out the online enquiry form on our website, registering for the TE-MAT scholarship exam, or visiting our Patna campus near NMCH College directly."
     },
     {
       question: "What is the admission process?",
-      answer: "The process is simple: 1. Submit an enquiry, 2. Receive academic counseling, 3. Attempt the T-MAT test for scholarships, 4. Submit documents, and 5. Complete enrollment."
+      answer: "The process is simple: 1. Submit an enquiry, 2. Receive academic counseling, 3. Attempt the TE-MAT test for scholarships, 4. Submit documents, and 5. Complete enrollment."
     },
     {
       question: "Which documents are required for admission?",
@@ -62,7 +62,7 @@ function AdmissionProcess() {
     },
     {
       question: "Is there an admission test?",
-      answer: "Yes, we conduct the T-MAT (Team Excellent Mentorship & Scholarship Aptitude Test) which helps evaluate student level and awards up to 100% fee scholarships."
+      answer: "Yes, we conduct the TE-MAT (Team Excellent Mentorship & Scholarship Aptitude Test) which helps evaluate student level and awards up to 100% fee scholarships."
     },
     {
       question: "Can I visit the Team Excellent center before admission?",
@@ -70,7 +70,7 @@ function AdmissionProcess() {
     },
     {
       question: "What are the course fees?",
-      answer: "Course fees vary depending on the class level and batch structure. We offer competitive fee models and generous scholarship waivers based on the T-MAT exam."
+      answer: "Course fees vary depending on the class level and batch structure. We offer competitive fee models and generous scholarship waivers based on the TE-MAT exam."
     },
     {
       question: "Are installment/payment options available?",
@@ -179,11 +179,11 @@ function AdmissionProcess() {
         ))}
       </div>
 
-      {/* Scholarship Slab Matrix (T-MAT Test) */}
+      {/* Scholarship Slab Matrix (TE-MAT Test) */}
       <div className="max-w-4xl mx-auto mt-20 bg-white border border-purple-100 rounded-3xl p-8 shadow-lg">
         <div className="text-center mb-8">
           <span className="bg-purple-100 text-[#5B2D7C] text-xs font-bold uppercase px-4 py-1.5 rounded-full">
-            T-MAT Scholarship Slabs
+            TE-MAT Scholarship Slabs
           </span>
           <h3 className="text-2xl sm:text-3xl font-extrabold text-[#522871] mt-3">
             Earn Up to 100% Scholarship on Course Fees
@@ -197,25 +197,25 @@ function AdmissionProcess() {
           <div className="bg-purple-50/70 border border-purple-100 p-5 rounded-2xl text-center">
             <div className="text-3xl font-black text-[#522871] mb-1">100%</div>
             <div className="text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Full Waiver</div>
-            <p className="text-xs text-gray-600">Top 10 Rankers in T-MAT Entrance Exam</p>
+            <p className="text-xs text-gray-600">Top 10 Rankers in TE-MAT Entrance Exam</p>
           </div>
 
           <div className="bg-purple-50/70 border border-purple-100 p-5 rounded-2xl text-center">
             <div className="text-3xl font-black text-[#b72e2f] mb-1">75%</div>
             <div className="text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Scholarship</div>
-            <p className="text-xs text-gray-600">Score Above 90% Marks in T-MAT</p>
+            <p className="text-xs text-gray-600">Score Above 90% Marks in TE-MAT</p>
           </div>
 
           <div className="bg-purple-50/70 border border-purple-100 p-5 rounded-2xl text-center">
             <div className="text-3xl font-black text-blue-600 mb-1">50%</div>
             <div className="text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Scholarship</div>
-            <p className="text-xs text-gray-600">Score 75% to 89% Marks in T-MAT</p>
+            <p className="text-xs text-gray-600">Score 75% to 89% Marks in TE-MAT</p>
           </div>
 
           <div className="bg-purple-50/70 border border-purple-100 p-5 rounded-2xl text-center">
             <div className="text-3xl font-black text-emerald-600 mb-1">25%</div>
             <div className="text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Scholarship</div>
-            <p className="text-xs text-gray-600">Score 60% to 74% Marks in T-MAT</p>
+            <p className="text-xs text-gray-600">Score 60% to 74% Marks in TE-MAT</p>
           </div>
         </div>
       </div>
@@ -229,7 +229,7 @@ function AdmissionProcess() {
           <li className="flex items-center gap-2">✅ 4 Recent Passport-size Photographs</li>
           <li className="flex items-center gap-2">✅ Mark sheet copy of previous qualifying exam</li>
           <li className="flex items-center gap-2">✅ Aadhaar Card or Valid Student ID Proof</li>
-          <li className="flex items-center gap-2">✅ T-MAT Admit Card & Score Card</li>
+          <li className="flex items-center gap-2">✅ TE-MAT Admit Card & Score Card</li>
           <li className="flex items-center gap-2">✅ Duly filled Admission Form</li>
           <li className="flex items-center gap-2">✅ Parent/Guardian Contact & ID Details</li>
         </ul>

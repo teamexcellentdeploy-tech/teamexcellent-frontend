@@ -52,7 +52,7 @@ export default function NeetDroppers() {
     },
     {
       question: "What is the NEET dropper coaching fee?",
-      answer: "Our fees are highly competitive. We offer up to 100% scholarship fee waivers based on performance in our T-MAT Scholarship Exam."
+      answer: "Our fees are highly competitive. We offer up to 100% scholarship fee waivers based on performance in our TE-MAT Scholarship Exam."
     },
     {
       question: "How can I enroll in the NEET dropper batch?",

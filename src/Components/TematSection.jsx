@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Award, ArrowRight } from "lucide-react";
 import EnrollmentForm from "./EnrollmentForm";
 
-export default function TMatSection({ theme = "purple" }) {
+export default function TematSection({ theme = "purple" }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const themeClasses = {
@@ -24,13 +24,13 @@ export default function TMatSection({ theme = "purple" }) {
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
               <span className="bg-amber-400 text-purple-950 text-[10px] sm:text-xs font-black uppercase px-3 py-1.5 rounded-full tracking-wider">
-                T-MAT Scholarship Test
+                TE-MAT Scholarship Test
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mt-6 mb-4 tracking-tight leading-tight">
                 Get Up to <span className="text-amber-300">100% Scholarship</span> on Course Fees
               </h2>
               <p className="text-purple-100 text-sm sm:text-base md:text-lg mb-8 leading-relaxed font-medium">
-                Unlock your dream of studying at top IITs and Medical Colleges through our <Link to="/iit-jee-coaching-in-patna" className="text-amber-300 font-bold hover:underline">JEE Main/Advanced Coaching</Link> & <Link to="/neet-coaching-in-patna" className="text-amber-300 font-bold hover:underline">NEET Preparation</Link>. Participate in <strong>T-MAT (Team Excellent Mentorship & Admission Test)</strong> to claim scholarship rewards. Check our <Link to="/admission" className="text-white font-bold underline hover:text-amber-200">Admission Process</Link>, read more <Link to="/about" className="text-white font-bold underline hover:text-amber-200">About Our Institute</Link>, or estimate scores with our <Link to="/rank-predictor" className="text-white font-bold underline hover:text-amber-200">Rank Predictor</Link>.
+                Unlock your dream of studying at top IITs and Medical Colleges through our <Link to="/iit-jee-coaching-in-patna" className="text-amber-300 font-bold hover:underline">JEE Main/Advanced Coaching</Link> & <Link to="/neet-coaching-in-patna" className="text-amber-300 font-bold hover:underline">NEET Preparation</Link>. Participate in <strong>TE-MAT (Team Excellent Mentorship & Admission Test)</strong> to claim scholarship rewards. Check our <Link to="/admission" className="text-white font-bold underline hover:text-amber-200">Admission Process</Link>, read more <Link to="/about" className="text-white font-bold underline hover:text-amber-200">About Our Institute</Link>, or estimate scores with our <Link to="/rank-predictor" className="text-white font-bold underline hover:text-amber-200">Rank Predictor</Link>.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
@@ -38,7 +38,7 @@ export default function TMatSection({ theme = "purple" }) {
                   onClick={() => setIsModalOpen(true)}
                   className="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-purple-950 font-black px-8 py-4 rounded-xl text-sm sm:text-base transition-all duration-200 shadow-md flex items-center justify-center gap-2"
                 >
-                  Apply for T-MAT Test
+                  Apply for TE-MAT Test
                   <ArrowRight className="w-5 h-5 text-purple-950" />
                 </button>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm text-purple-200 font-semibold justify-center sm:justify-start">
@@ -66,7 +66,7 @@ export default function TMatSection({ theme = "purple" }) {
       <EnrollmentForm
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
-        initialCourse="T-MAT Scholarship"
+        initialCourse="TE-MAT Scholarship"
       />
     </div>
   );

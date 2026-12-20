@@ -184,7 +184,7 @@ export default function ExploreLinks() {
         },
         { 
           to: "/scholarship", 
-          label: "T-MAT 100% Scholarship Test", 
+          label: "TE-MAT 100% Scholarship Test",
           desc: "Take the talent reward exam to qualify for up to 100% fee waivers on tuition.",
           icon: <Sparkles className="w-5 h-5" /> 
         },

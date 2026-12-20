@@ -160,7 +160,7 @@ export default function Footer() {
             <li><Link to="/neet-dropper-coaching-in-patna" className="hover:text-gray-300 transition-colors">NEET Droppers Batch</Link></li>
             <li><Link to="/neet-class-12-in-patna" className="hover:text-gray-300 transition-colors">NEET Class 12 Boards</Link></li>
             <li><Link to="/class-6-to-10" className="hover:text-gray-300 transition-colors">Class 6–10 Foundation</Link></li>
-            <li><Link to="/scholarship" className="hover:text-gray-300 transition-colors">Scholarship (T-MAT)</Link></li>
+            <li><Link to="/scholarship" className="hover:text-gray-300 transition-colors">Scholarship (TE-MAT)</Link></li>
           </ul>
         </div>
 

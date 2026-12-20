@@ -15,7 +15,7 @@ export default function Neet() {
     },
     {
       q: "Why choose Team Excellent for NEET UG preparation in Patna?",
-      a: "Team Excellent stands out with its 100% NCERT-aligned curriculum, 1-on-1 daily doubt desks, high-yield Daily Practice Problems (DPPs), real OMR-based simulated test series, small batches (35-45 students), and up to 100% scholarship via the T-MAT exam."
+      a: "Team Excellent stands out with its 100% NCERT-aligned curriculum, 1-on-1 daily doubt desks, high-yield Daily Practice Problems (DPPs), real OMR-based simulated test series, small batches (35-45 students), and up to 100% scholarship via the TE-MAT exam."
     },
     {
       q: "What batches are available for NEET coaching at Team Excellent Patna?",
@@ -23,7 +23,7 @@ export default function Neet() {
     },
     {
       q: "What is the fee structure for NEET coaching at Team Excellent?",
-      a: "Our fee structure is affordable and transparent. Deserving students can avail up to 100% fee waivers on tuition through the Team Excellent Talent Search & Scholarship Test (T-MAT)."
+      a: "Our fee structure is affordable and transparent. Deserving students can avail up to 100% fee waivers on tuition through the Team Excellent Talent Search & Scholarship Test (TE-MAT)."
     },
     {
       q: "Does Team Excellent provide NEET study material and test series?",
@@ -171,7 +171,7 @@ export default function Neet() {
             ],
             "offers": {
               "@type": "Offer",
-              "category": "Up to 100% Scholarship via T-MAT Exam",
+              "category": "Up to 100% Scholarship via TE-MAT Exam",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             },

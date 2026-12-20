@@ -115,7 +115,7 @@ export default function Class10() {
                 "name": "Can Class 10 students win scholarships for Class 11 batches?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, through our T-MAT scholarship exam, top-performing Class 10 students can earn up to 100% scholarship for their 2-year JEE or NEET program."
+                  "text": "Yes, through our TE-MAT scholarship exam, top-performing Class 10 students can earn up to 100% scholarship for their 2-year JEE or NEET program."
                 }
               }
             ]

@@ -120,7 +120,7 @@ export default function Navbar() {
     },
     { 
       to: "/scholarship", 
-      title: "T-MAT Scholarship", 
+      title: "TE-MAT Scholarship",
       desc: "Up to 100% scholarship entrance exam",
       badge: "Scholarship"
     },
@@ -161,7 +161,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1 bg-amber-400/20 text-amber-300 px-2 py-0.5 rounded-full text-[10px] font-bold border border-amber-400/30">
-              <Sparkles className="w-3 h-3 text-amber-300" /> T-MAT 2026-27
+              <Sparkles className="w-3 h-3 text-amber-300" /> TE-MAT 2026-27
             </span>
             <span className="hidden sm:inline text-purple-100 font-medium">
               Admissions Open for JEE & NEET Batches | Up to 100% Scholarship

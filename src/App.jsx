@@ -65,6 +65,7 @@ const TestSeries = withSuspense(lazy(() => import('./Pages/TestSeries')))
 const Scholarship = withSuspense(lazy(() => import('./Pages/Scholarship')))
 
 import WhatsAppButton from './Components/WhatsAppButton'
+import TematRegistration from './Components/TematRegistration'
 
 function LoadingFallback() {
   return (
@@ -118,90 +119,92 @@ export default function App() {
         <meta name="twitter:title" content="Team Excellent - Best Institute in Patna for JEE, NEET & Foundations" />
         <meta name="twitter:image" content="https://teamexcellentcareerinstitute.in/logo192.png" />
       </Helmet>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/admission" element={<Admission />} />
+      <TematRegistration>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/admission" element={<Admission />} />
 
-        <Route path="/programs/jee" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
-        <Route path="/programs/neet" element={<Navigate to="/neet-coaching-in-patna" replace />} />
-        <Route path="/best-jee-coaching-in-patna" element={<Jee />} />
-        <Route path="/programs/jee-main-coaching-in-patna" element={<Navigate to="/jee-main-coaching-in-patna" replace />} />
-        <Route path="/programs/class-6-to-10" element={<Navigate to="/class-6-to-10" replace />} />
-        <Route path="/programs/jee-advanced-coaching-in-patna" element={<Navigate to="/jee-advanced-coaching-in-patna" replace />} />
-        <Route path="/programs/jee-class-11-in-patna" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
-        <Route path="/programs/jee-class-12-in-patna" element={<Navigate to="/jee-coaching-in-patna" replace />} />
-        <Route path="/programs/jee-droppers-in-patna" element={<Navigate to="/jee-dropper-coaching-in-patna" replace />} />
-        <Route path="/programs/neet-class-11-in-patna" element={<Navigate to="/neet-coaching-in-patna" replace />} />
-        <Route path="/programs/neet-class-12-in-patna" element={<Navigate to="/neet-class-12-in-patna" replace />} />
-        <Route path="/programs/neet-droppers-in-patna" element={<Navigate to="/neet-dropper-coaching-in-patna" replace />} />
-        <Route path="/programs/class-6-in-patna" element={<Navigate to="/class-6-in-patna" replace />} />
-        <Route path="/programs/class-7-in-patna" element={<Navigate to="/class-7-in-patna" replace />} />
-        <Route path="/programs/class-8-in-patna" element={<Navigate to="/class-8-in-patna" replace />} />
-        <Route path="/programs/class-9-in-patna" element={<Navigate to="/class-9-in-patna" replace />} />
-        <Route path="/programs/class-10-in-patna" element={<Navigate to="/class-10-in-patna" replace />} />
+          <Route path="/programs/jee" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
+          <Route path="/programs/neet" element={<Navigate to="/neet-coaching-in-patna" replace />} />
+          <Route path="/best-jee-coaching-in-patna" element={<Jee />} />
+          <Route path="/programs/jee-main-coaching-in-patna" element={<Navigate to="/jee-main-coaching-in-patna" replace />} />
+          <Route path="/programs/class-6-to-10" element={<Navigate to="/class-6-to-10" replace />} />
+          <Route path="/programs/jee-advanced-coaching-in-patna" element={<Navigate to="/jee-advanced-coaching-in-patna" replace />} />
+          <Route path="/programs/jee-class-11-in-patna" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
+          <Route path="/programs/jee-class-12-in-patna" element={<Navigate to="/jee-coaching-in-patna" replace />} />
+          <Route path="/programs/jee-droppers-in-patna" element={<Navigate to="/jee-dropper-coaching-in-patna" replace />} />
+          <Route path="/programs/neet-class-11-in-patna" element={<Navigate to="/neet-coaching-in-patna" replace />} />
+          <Route path="/programs/neet-class-12-in-patna" element={<Navigate to="/neet-class-12-in-patna" replace />} />
+          <Route path="/programs/neet-droppers-in-patna" element={<Navigate to="/neet-dropper-coaching-in-patna" replace />} />
+          <Route path="/programs/class-6-in-patna" element={<Navigate to="/class-6-in-patna" replace />} />
+          <Route path="/programs/class-7-in-patna" element={<Navigate to="/class-7-in-patna" replace />} />
+          <Route path="/programs/class-8-in-patna" element={<Navigate to="/class-8-in-patna" replace />} />
+          <Route path="/programs/class-9-in-patna" element={<Navigate to="/class-9-in-patna" replace />} />
+          <Route path="/programs/class-10-in-patna" element={<Navigate to="/class-10-in-patna" replace />} />
 
-        {/* Program Routes */}
-        <Route path="/jee-coaching-in-patna" element={<JeeClass12 />} />
-        <Route path="/iit-jee-coaching-in-patna" element={<JeeClass11 />} />
-        <Route path="/class-6-to-10" element={<Class6to10 />} />
-        <Route path="/neet-coaching-in-patna" element={<NeetClass11 />} />
-        <Route path="/best-neet-coaching-in-patna" element={<Neet />} />
+          {/* Program Routes */}
+          <Route path="/jee-coaching-in-patna" element={<JeeClass12 />} />
+          <Route path="/iit-jee-coaching-in-patna" element={<JeeClass11 />} />
+          <Route path="/class-6-to-10" element={<Class6to10 />} />
+          <Route path="/neet-coaching-in-patna" element={<NeetClass11 />} />
+          <Route path="/best-neet-coaching-in-patna" element={<Neet />} />
 
-        {/* New Program Subroutes */}
-        <Route path="/jee-main-coaching-in-patna" element={<JeeMainCoaching />} />
-        <Route path="/jee-advanced-coaching-in-patna" element={<JeeAdvancedCoaching />} />
-        <Route path="/jee-class-11-in-patna" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
-        <Route path="/jee-class-12-in-patna" element={<Navigate to="/jee-coaching-in-patna" replace />} />
-        <Route path="/jee-dropper-coaching-in-patna" element={<JeeDroppers />} />
-        <Route path="/jee-droppers-in-patna" element={<Navigate to="/jee-dropper-coaching-in-patna" replace />} />
+          {/* New Program Subroutes */}
+          <Route path="/jee-main-coaching-in-patna" element={<JeeMainCoaching />} />
+          <Route path="/jee-advanced-coaching-in-patna" element={<JeeAdvancedCoaching />} />
+          <Route path="/jee-class-11-in-patna" element={<Navigate to="/iit-jee-coaching-in-patna" replace />} />
+          <Route path="/jee-class-12-in-patna" element={<Navigate to="/jee-coaching-in-patna" replace />} />
+          <Route path="/jee-dropper-coaching-in-patna" element={<JeeDroppers />} />
+          <Route path="/jee-droppers-in-patna" element={<Navigate to="/jee-dropper-coaching-in-patna" replace />} />
 
-        <Route path="/neet-class-11-in-patna" element={<Navigate to="/neet-coaching-in-patna" replace />} />
-        <Route path="/neet-class-12-in-patna" element={<NeetClass12 />} />
-        <Route path="/neet-dropper-coaching-in-patna" element={<NeetDroppers />} />
-        <Route path="/neet-droppers-in-patna" element={<Navigate to="/neet-dropper-coaching-in-patna" replace />} />
+          <Route path="/neet-class-11-in-patna" element={<Navigate to="/neet-coaching-in-patna" replace />} />
+          <Route path="/neet-class-12-in-patna" element={<NeetClass12 />} />
+          <Route path="/neet-dropper-coaching-in-patna" element={<NeetDroppers />} />
+          <Route path="/neet-droppers-in-patna" element={<Navigate to="/neet-dropper-coaching-in-patna" replace />} />
 
-        <Route path="/class-6-in-patna" element={<Class6 />} />
-        <Route path="/class-7-in-patna" element={<Class7 />} />
-        <Route path="/class-8-in-patna" element={<Class8 />} />
-        <Route path="/class-9-in-patna" element={<Class9 />} />
-        <Route path="/class-10-in-patna" element={<Class10 />} />
+          <Route path="/class-6-in-patna" element={<Class6 />} />
+          <Route path="/class-7-in-patna" element={<Class7 />} />
+          <Route path="/class-8-in-patna" element={<Class8 />} />
+          <Route path="/class-9-in-patna" element={<Class9 />} />
+          <Route path="/class-10-in-patna" element={<Class10 />} />
 
-        {/* New Resource Routes */}
-        <Route path="/study-material" element={<StudyMaterial />} />
-        <Route path="/test-series" element={<TestSeries />} />
-        <Route path="/scholarship" element={<Scholarship />} />
+          {/* New Resource Routes */}
+          <Route path="/study-material" element={<StudyMaterial />} />
+          <Route path="/test-series" element={<TestSeries />} />
+          <Route path="/scholarship" element={<Scholarship />} />
 
-        {/* Blog Routes */}
-        <Route path="/blogs" element={<Blogs />} />
-        <Route path="/blogs/:permalink" element={<BlogDetail />} />
+          {/* Blog Routes */}
+          <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blogs/:permalink" element={<BlogDetail />} />
 
-        {/* Admin Routes */}
-        <Route path="/admin" element={<AdminDashboard />} />
-        <Route path="/admin/marks" element={<AdminLogin />} />
-        <Route path="/admin/blogs" element={<AdminBlogs />} />
-        <Route path="/admin/enrollments" element={<AdminEnrollments />} />
-        <Route path="/admin/counseling" element={<AdminCounseling />} />
-        <Route path="/admin/reviews" element={<AdminReviews />} />
-        <Route path="/admin/careers" element={<AdminCareers />} />
-        <Route path="/admin/blogs/new" element={<BlogEditor />} />
-        <Route path="/admin/blogs/edit/:id" element={<BlogEditor />} />
+          {/* Admin Routes */}
+          <Route path="/admin" element={<AdminDashboard />} />
+          <Route path="/admin/marks" element={<AdminLogin />} />
+          <Route path="/admin/blogs" element={<AdminBlogs />} />
+          <Route path="/admin/enrollments" element={<AdminEnrollments />} />
+          <Route path="/admin/counseling" element={<AdminCounseling />} />
+          <Route path="/admin/reviews" element={<AdminReviews />} />
+          <Route path="/admin/careers" element={<AdminCareers />} />
+          <Route path="/admin/blogs/new" element={<BlogEditor />} />
+          <Route path="/admin/blogs/edit/:id" element={<BlogEditor />} />
 
-        {/* Other Routes */}
-        <Route path="/rank-predictor" element={<RankPredictor />} />
-        <Route path="/college-predictor" element={<CollegePredictor />} />
-        <Route path="/student-portal" element={<Student />} />
-        <Route path="/result" element={<Result />} />
-        <Route path="/result/jee" element={<JeeResult />} />
-        <Route path="/result/neet" element={<NeetResult />} />
-        <Route path="/careers" element={<Careers />} />
-        <Route path="/careers/:id" element={<CareerDetail />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/admin-login" element={<AdminLogin />} />
-        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-        <Route path="/terms-of-service" element={<TermsOfService />} />
-        <Route path="*" element={<ProgramPage title="404 Not Found" />} />
-      </Routes>
+          {/* Other Routes */}
+          <Route path="/rank-predictor" element={<RankPredictor />} />
+          <Route path="/college-predictor" element={<CollegePredictor />} />
+          <Route path="/student-portal" element={<Student />} />
+          <Route path="/result" element={<Result />} />
+          <Route path="/result/jee" element={<JeeResult />} />
+          <Route path="/result/neet" element={<NeetResult />} />
+          <Route path="/careers" element={<Careers />} />
+          <Route path="/careers/:id" element={<CareerDetail />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/admin-login" element={<AdminLogin />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-service" element={<TermsOfService />} />
+          <Route path="*" element={<ProgramPage title="404 Not Found" />} />
+        </Routes>
+      </TematRegistration>
       <WhatsAppButton />
     </Router>
   )

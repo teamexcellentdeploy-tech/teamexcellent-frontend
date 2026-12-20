@@ -112,10 +112,10 @@ export default function Class9() {
               },
               {
                 "@type": "Question",
-                "name": "Can Class 9 students get admission through T-MAT scholarship exam?",
+                "name": "Can Class 9 students get admission through TE-MAT scholarship exam?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, students can take the T-MAT scholarship exam and win up to 100% scholarship on tuition fees for their Class 9 foundation batch."
+                  "text": "Yes, students can take the TE-MAT scholarship exam and win up to 100% scholarship on tuition fees for their Class 9 foundation batch."
                 }
               }
             ]

@@ -216,9 +216,9 @@ function ContactUs() {
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
-              <h4 className="font-bold text-[#b72e2f] text-lg mb-2">📜 T-MAT Scholarship</h4>
+              <h4 className="font-bold text-[#b72e2f] text-lg mb-2">📜 TE-MAT Scholarship</h4>
               <p className="text-xs text-gray-600 leading-relaxed">
-                Inquire about T-MAT test dates, syllabus, and scholarship waivers up to 100% on <Link to="/admission" className="font-bold underline">Admission Page</Link>.
+                Inquire about TE-MAT test dates, syllabus, and scholarship waivers up to 100% on <Link to="/admission" className="font-bold underline">Admission Page</Link>.
               </p>
             </div>
 

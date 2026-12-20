@@ -192,7 +192,7 @@ export default function NeetClass11() {
     { label: "NEET Coaching in Patna", to: "/neet-coaching-in-patna" },
     { label: "NEET Droppers Batch", to: "/neet-dropper-coaching-in-patna" },
     { label: "NEET Class 12 Boards Prep", to: "/neet-class-12-in-patna" },
-    { label: "NEET Scholarship (T-MAT)", to: "/scholarship" },
+    { label: "NEET Scholarship (TE-MAT)", to: "/scholarship" },
     { label: "NEET Admission Process", to: "/admission" },
     { label: "NEET Results & Stars", to: "/result" }
   ];
@@ -318,7 +318,7 @@ export default function NeetClass11() {
             ],
             "offers": {
               "@type": "Offer",
-              "category": "Scholarship Available up to 100% via T-MAT",
+              "category": "Scholarship Available up to 100% via TE-MAT",
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             }
@@ -900,7 +900,7 @@ export default function NeetClass11() {
             <div className="max-w-3xl mx-auto bg-white border border-slate-100 rounded-3xl p-8 shadow-sm">
               <h3 className="font-bold text-base text-slate-800 mb-3">NEET Coaching Fees at Team Excellent</h3>
               <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mb-6">
-                NEET coaching fees vary depending on the course, batch, and duration. Contact Team Excellent for the current fee structure, available T-MAT scholarships, and enrollment schedules.
+                NEET coaching fees vary depending on the course, batch, and duration. Contact Team Excellent for the current fee structure, available TE-MAT scholarships, and enrollment schedules.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <button 

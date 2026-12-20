@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { BookOpen, Target, Award, Layers, ArrowRight, GraduationCap, Laptop, HelpCircle, Trophy, TrendingUp, ClipboardCheck, Clock, Users } from "lucide-react";
 import EnrollmentForm from "./EnrollmentForm";
 import FAQSection from "./FAQSection";
-import TMatSection from "./TMatSection";
+import TematSection from "./TematSection";
 import ExploreLinks from "./ExploreLinks";
 import StudyMaterialSection from "./StudyMaterialSection";
 
@@ -77,7 +77,7 @@ function JeeContent() {
       title: "Admission Process & Scholarships",
       detail: (
         <>
-          Simple step-by-step enrollment. Take our T-MAT entrance test to earn up to 100% fee scholarship. Learn more in our <Link to="/admission" className="font-bold text-[#b72e2f] hover:underline">Admission Guidelines</Link>.
+          Simple step-by-step enrollment. Take our TE-MAT entrance test to earn up to 100% fee scholarship. Learn more in our <Link to="/admission" className="font-bold text-[#b72e2f] hover:underline">Admission Guidelines</Link>.
         </>
       ),
     },
@@ -98,7 +98,7 @@ function JeeContent() {
     },
     {
       question: "What is the JEE coaching fee at Team Excellent?",
-      answer: "Our fees are highly competitive. We also offer scholarships of up to 100% based on the T-MAT Scholarship Exam. Please contact our Patna admission desk for detailed fee structures for specific batches."
+      answer: "Our fees are highly competitive. We also offer scholarships of up to 100% based on the TE-MAT Scholarship Exam. Please contact our Patna admission desk for detailed fee structures for specific batches."
     },
     {
       question: "Does Team Excellent offer JEE coaching for Class 11 students?",
@@ -130,7 +130,7 @@ function JeeContent() {
     },
     {
       question: "How can I take admission for JEE coaching in Patna?",
-      answer: "You can register for our T-MAT exam, submit an enquiry form on our website, or visit our center near NMCH College, Patna for a direct counseling session."
+      answer: "You can register for our TE-MAT exam, submit an enquiry form on our website, or visit our center near NMCH College, Patna for a direct counseling session."
     },
     {
       question: "What is the best JEE coaching institute in Patna for serious preparation?",
@@ -167,7 +167,7 @@ function JeeContent() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 rounded-full border border-purple-100 bg-purple-50/80 px-4 py-1.5 text-[10px] sm:text-xs font-semibold text-[#5B2D7C] shadow-sm backdrop-blur-sm mb-6">
             <BookOpen className="w-4 h-4 text-[#5B2D7C]" />
-            <span className="tracking-wide">Engineering Entrance Preparation | Up to 100% Scholarship after T-MAT Test</span>
+            <span className="tracking-wide">Engineering Entrance Preparation | Up to 100% Scholarship after TE-MAT Test</span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-[#1e1b4b] leading-tight mb-6">
@@ -355,7 +355,7 @@ function JeeContent() {
         </div>
       </div>
 
-      <TMatSection theme="purple" />
+      <TematSection theme="purple" />
 
       {/* Our JEE Preparation Strategy */}
       <div className="max-w-6xl mx-auto mt-24 px-4">
@@ -593,7 +593,7 @@ function JeeContent() {
           </Link>{" "}
           and{" "}
           <Link to="/scholarship" className="text-[#b72e2f] font-bold hover:underline">
-            T-MAT Scholarship Scheme
+            TE-MAT Scholarship Scheme
           </Link>. Also explore our{" "}
           <Link to="/neet-coaching-in-patna" className="text-[#5B2D7C] font-bold hover:underline">
             NEET Coaching in Patna
